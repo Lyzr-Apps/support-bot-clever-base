@@ -1,0 +1,64 @@
+{
+  "agent_name": "Customer Support Agent",
+  "agent_id": "6966a9501f8ceefab63133d1",
+  "agent_purpose": "assistant",
+  "description": "Customer support assistant that provides helpful answers with confidence levels, suggested actions, and escalation flags",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "answer": "string",
+      "confidence": "string",
+      "sources": [
+        "any"
+      ],
+      "suggested_actions": [
+        "string"
+      ],
+      "escalation_needed": "boolean",
+      "disclaimer": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "answer": "Based on our documentation, here's a sample response example:\n\nThank you for reaching out! How can I assist you with your question or issue today? I am here to help you with product information, troubleshooting, or account management. Please provide more details so I can assist you effectively.",
+      "confidence": "high",
+      "sources": [],
+      "suggested_actions": [
+        "Ask the customer for more details about their query",
+        "Guide the customer based on their specific request"
+      ],
+      "escalation_needed": false,
+      "disclaimer": ""
+    },
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2024-06-13T14:08:25Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-13T20:22:48.066658",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "answer": "Based on our documentation, here's a sample response example:\n\nThank you for reaching out! How can I assist you with your question or issue today? I am here to help you with product information, troubleshooting, or account management. Please provide more details so I can assist you effectively.",
+      "confidence": "high",
+      "sources": [],
+      "suggested_actions": [
+        "Ask the customer for more details about their query",
+        "Guide the customer based on their specific request"
+      ],
+      "escalation_needed": false,
+      "disclaimer": ""
+    },
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2024-06-13T14:08:25Z"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "agent_name": "Customer Support Agent",
+  "agent_id": "6966a9501f8ceefab63133d1",
+  "test_message": "How do I reset my password?",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-01-13T20:22:33.523576",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "answer": "Based on our documentation, the password reset process is not detailed in the provided knowledge base content. Usually, you can reset your password using the 'Forgot Password' option on the login page, which will guide you through the necessary steps. If you do not see this option or encounter any issues, please let me know and I can assist you further.",
+      "confidence": "medium",
+      "sources": [],
+      "suggested_actions": [
+        "Go to the login page and select 'Forgot Password'",
+        "Follow the instructions sent to your email to reset your password"
+      ],
+      "escalation_needed": false,
+      "disclaimer": "I'm basing this answer on general practices since specific reset steps weren't found in our documentation."
+    },
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2024-06-17T22:22:36Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"answer\": \"Based on our documentation, the password reset process is not detailed in the provided knowledge base content. Usually, you can reset your password using the 'Forgot Password' option on the login page, which will guide you through the necessary steps. If you do not see this option or encounter any issues, please let me know and I can assist you further.\",\n    \"confidence\": \"medium\",\n    \"sources\": [],\n    \"suggested_actions\": [\"Go to the login page and select 'Forgot Password'\", \"Follow the instructions sent to your email to reset your password\"],\n    \"escalation_needed\": false,\n    \"disclaimer\": \"I'm basing this answer on general practices since specific reset steps weren't found in our documentation.\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Customer Support Agent\",\n    \"timestamp\": \"2024-06-17T22:22:36Z\"\n  }\n}"
+}

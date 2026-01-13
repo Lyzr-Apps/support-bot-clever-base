@@ -1,0 +1,76 @@
+{
+  "workflow_name": "Customer Support Chatbot System",
+  "workflow_type": "single_agent",
+  "created_at": "2026-01-13T00:00:00Z",
+  "nodes": [
+    {
+      "id": "user_input",
+      "type": "Input",
+      "label": "Customer Query",
+      "nodeCategory": "input",
+      "position": {
+        "x": 100,
+        "y": 200
+      }
+    },
+    {
+      "id": "support_agent",
+      "type": "Agent",
+      "label": "Customer Support Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6966a9501f8ceefab63133d1",
+      "agent_name": "Customer Support Agent",
+      "position": {
+        "x": 400,
+        "y": 200
+      }
+    },
+    {
+      "id": "response_output",
+      "type": "Output",
+      "label": "Support Response",
+      "nodeCategory": "end",
+      "position": {
+        "x": 700,
+        "y": 200
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "user_input",
+      "target": "support_agent"
+    },
+    {
+      "source": "support_agent",
+      "target": "response_output"
+    }
+  ],
+  "agents": [
+    {
+      "agent_id": "6966a9501f8ceefab63133d1",
+      "name": "Customer Support Agent",
+      "type": "Single",
+      "description": "Answers customer queries about products, technical troubleshooting, and account management by searching website knowledge base. Provides clear disclaimers when uncertain about answers.",
+      "role": "Customer Support Specialist",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "has_knowledge_base": true,
+      "rag_id": "6966a93f04de7d37001a927c",
+      "rag_name": "customersupportknowledgebaseru1x",
+      "trigger": "Send on Chat Interface",
+      "response_schema_file": "response_schemas/customer_support_agent_response.json"
+    }
+  ],
+  "knowledge_bases": [
+    {
+      "rag_id": "6966a93f04de7d37001a927c",
+      "rag_name": "customersupportknowledgebaseru1x",
+      "name": "Customer Support Knowledge Base",
+      "description": "Contains website data including product information, FAQs, troubleshooting guides, and account management documentation for customer support",
+      "used_by_agents": ["6966a9501f8ceefab63133d1"]
+    }
+  ]
+}

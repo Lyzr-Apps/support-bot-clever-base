@@ -1,0 +1,28 @@
+{
+  "workflow_name": "Customer Support Chatbot System",
+  "status": "complete",
+  "created_at": "2026-01-13T00:00:00Z",
+  "agents_created": 1,
+  "agents": {
+    "Customer Support Agent": {
+      "agent_id": "6966a9501f8ceefab63133d1",
+      "status": "created",
+      "has_knowledge_base": true,
+      "rag_id": "6966a93f04de7d37001a927c",
+      "response_schema_saved": true,
+      "tested": true
+    }
+  },
+  "knowledge_bases": {
+    "Customer Support Knowledge Base": {
+      "rag_id": "6966a93f04de7d37001a927c",
+      "rag_name": "customersupportknowledgebaseru1x",
+      "status": "created"
+    }
+  },
+  "next_steps": [
+    "Ingest website data into knowledge base (product info, FAQs, troubleshooting guides)",
+    "Test agent responses with sample customer queries",
+    "UI Generator can now create the chat interface"
+  ]
+}
